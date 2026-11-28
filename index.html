@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111214">
+    <meta
+      name="description"
+      content="Perfil de Emily rlly — subscrição, publicações e informações do perfil."
+    >
+    <title>Emily rlly — Perfil</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <section class="age-gate" id="age-gate" aria-labelledby="age-title">
+      <label class="language-control age-language-control" for="age-language">
+        <span class="visually-hidden">Language</span>
+        <select id="age-language" aria-label="Language">
+          <option value="en" selected>English</option>
+          <option value="pt">Português</option>
+        </select>
+      </label>
+      <div class="age-card">
+        <div class="age-symbol" aria-hidden="true">18<span>+</span></div>
+        <h1 id="age-title" data-i18n="ageTitle">Adults Only</h1>
+        <p id="age-copy" data-i18n="ageCopy">
+          This content is intended for adults aged 18 and older. By continuing,
+          you confirm that you are at least 18 years old.
+        </p>
+        <button class="age-continue" id="age-continue" type="button" data-i18n="continue18">
+          Continue (18+)
+        </button>
+        <p class="age-error" id="age-error" role="alert" data-i18n="storageError" hidden>
+          Não foi possível guardar a confirmação nesta sessão. Ativa o armazenamento
+          do navegador e tenta novamente.
+        </p>
+      </div>
+      <p class="age-footer">Adults only <span aria-hidden="true">·</span> 18+</p>
+    </section>
+
+    <main class="site-shell" id="profile" hidden>
+      <header class="site-toolbar">
+        <img class="profile-logo" src="assets/koraflash-logo.jpeg" alt="KORA Flash 18+">
+        <label class="language-control" for="profile-language">
+          <span class="visually-hidden">Language</span>
+          <select id="profile-language" aria-label="Language">
+            <option value="en" selected>English</option>
+            <option value="pt">Português</option>
+          </select>
+        </label>
+      </header>
+      <div class="page-grid">
+        <div class="profile-column">
+          <section class="profile-card" aria-label="Perfil de Emily rlly">
+            <div class="cover-placeholder">
+              <img
+                class="cover-photo"
+                id="cover-photo"
+                data-src="assets/cover-photo.jpeg"
+                alt="Emily rlly cover photo"
+                hidden
+              >
+              <span class="cover-live-badge" id="cover-live-badge" role="status">
+                <span class="live-dot" aria-hidden="true"></span>
+                LIVE
+              </span>
+            </div>
+            <div class="profile-details">
+              <div class="profile-topline">
+                <div class="avatar-placeholder">
+                  <svg viewBox="0 0 48 48" aria-hidden="true">
+                    <circle cx="24" cy="17" r="8"></circle>
+                    <path d="M8 41c1.7-8.1 7.4-12 16-12s14.3 3.9 16 12"></path>
+                  </svg>
+                  <img
+                    class="avatar-photo"
+                    id="profile-photo"
+                    data-src="assets/profile-photo.jpeg"
+                    alt="Emily rlly profile photo"
+                    hidden
+                  >
+                </div>
+                <button class="share-button" id="share-button" type="button" aria-label="Partilhar perfil">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"></path>
+                    <path d="M5 12v7h14v-7"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="name-row">
+                <h1>Emily rlly</h1>
+                <span class="verified" aria-label="Perfil verificado">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M10 1.5 12.2 3l2.7-.1 1.1 2.5 2.2 1.5-.7 2.7.7 2.7-2.2 1.5-1.1 2.5-2.7-.1L10 17.7l-2.2-1.5-2.7.1L4 13.8l-2.2-1.5.7-2.7-.7-2.7L4 5.4l1.1-2.5 2.7.1z"></path>
+                    <path class="check" d="m6.8 9.9 2.1 2.1 4.4-4.5"></path>
+                  </svg>
+                </span>
+                <span class="live-pill" id="live-indicator" hidden><span class="live-dot"></span> LIVE</span>
+              </div>
+              <div class="handle-row">
+                <p class="handle">@emilyrlly</p>
+                <span class="presence" id="presence" data-online="false">
+                  <span class="presence-dot" aria-hidden="true"></span>
+                  <span id="presence-label" data-i18n="offline">Offline</span>
+                </span>
+              </div>
+              <p class="profile-bio" data-i18n="bio">Your VIP corner ✨ Subscribe to see more and join me live!</p>
+              <p class="location">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M16 8.3c0 4.1-6 9.2-6 9.2S4 12.4 4 8.3a6 6 0 1 1 12 0Z"></path>
+                  <circle cx="10" cy="8" r="2"></circle>
+                </svg>
+                United Kingdom
+              </p>
+              <div class="stats" aria-label="Estatísticas do perfil">
+                <div class="stat">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <rect x="3" y="3" width="14" height="14" rx="2"></rect>
+                    <path d="M6.5 13.5 9 10l2 2 2-3 2.5 4.5"></path>
+                  </svg>
+                  <strong>139</strong><span data-i18n="posts">Posts</span>
+                </div>
+                <div class="stat">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <rect x="2.5" y="3.5" width="15" height="13" rx="2"></rect>
+                    <circle cx="7" cy="8" r="1.5"></circle>
+                    <path d="m4 14 4-3 2 1.5 3-3 3 4.5"></path>
+                  </svg>
+                  <strong>303</strong><span data-i18n="photos">Photos</span>
+                </div>
+                <div class="stat">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <rect x="2.5" y="4" width="15" height="12" rx="2"></rect>
+                    <path d="m8 7 5 3-5 3z"></path>
+                  </svg>
+                  <strong>1350</strong><span data-i18n="videos">Videos</span>
+                </div>
+                <div class="stat">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M10 17s-7-4.2-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 17 8c0 4.8-7 9-7 9Z"></path>
+                  </svg>
+                  <strong>283.8K</strong><span data-i18n="likes">Likes</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="subscription-card mobile-subscription" aria-labelledby="subscription-heading">
+            <div class="section-label" id="subscription-heading" data-i18n="subscription">SUBSCRIPTION</div>
+            <p class="offer-title" data-i18n="offerTitle">Limited offer - 75% off for 30 days!</p>
+            <div class="promo-message">
+              <span class="promo-sparkle" aria-hidden="true">✦</span>
+              <p><strong>FLASH SALE</strong> - Massive discount, get it before it's gone! First 100 subs only! 💗</p>
+            </div>
+            <a class="purchase-button" href="https://pay.hotmart.com/Y103757032E?off=m7iugbdj&amp;bid=1795821424740">
+              <span data-i18n="subscribe">SUBSCRIBE</span>
+              <strong data-i18n="monthlyPrice">$20.00 for 30 days</strong>
+            </a>
+            <p class="normal-price" data-i18n="normalPrice">Regular price $41.99 /month</p>
+            <div class="bundle-heading">
+              <span data-i18n="bundles">SUBSCRIPTION BUNDLES</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 12 5-5 5 5"></path></svg>
+            </div>
+            <a class="purchase-button bundle-button" href="https://pay.hotmart.com/W107535836D?off=cn70f63k&amp;bid=1794524996005">
+              <span data-i18n="twelveMonths">12 MONTHS</span>
+              <strong>$75.00 total</strong>
+            </a>
+          </section>
+
+          <section class="posts-section" aria-label="Profile content">
+            <div class="post-tabs" role="tablist" aria-label="Conteúdo do perfil">
+              <button class="post-tab is-active" id="posts-tab" type="button" role="tab" aria-controls="posts-panel" aria-selected="true" data-i18n="postsTab">POSTS</button>
+              <button class="post-tab" id="media-tab" type="button" role="tab" aria-controls="media-panel" aria-selected="false" data-i18n="mediaTab">MEDIA</button>
+            </div>
+            <div class="tab-panel" id="posts-panel" role="tabpanel" aria-labelledby="posts-tab">
+              <p class="preview-count" id="posts-count">Showing 5 of 139 posts</p>
+              <div class="preview-grid" id="posts-grid" aria-label="Post previews"></div>
+            </div>
+            <div class="tab-panel" id="media-panel" role="tabpanel" aria-labelledby="media-tab" hidden>
+              <p class="preview-count" id="media-count">Showing 4 of 321 media items</p>
+              <div class="preview-grid media-grid" id="media-grid" aria-label="Media previews"></div>
+            </div>
+            <div class="lifetime-cta">
+              <div class="lifetime-lock" data-lock-icon aria-hidden="true"></div>
+              <a class="subscribe-to-view lifetime-button" id="lifetime-button" href="https://pay.hotmart.com/B104491931F?off=eyqtme27&amp;bid=1794524989375" data-i18n="lifetimeCta">
+                SUBSCRIBE TO VIEW USER POSTS — LIFETIME ACCESS
+              </a>
+            </div>
+          </section>
+          <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="dialog-title">
+            <form method="dialog" class="dialog-close-form">
+              <button class="dialog-close" aria-label="Close dialog">×</button>
+            </form>
+            <div class="dialog-lock" data-lock-icon aria-hidden="true"></div>
+            <h2 id="dialog-title" data-i18n="lockedTitle">This preview is locked</h2>
+            <p id="dialog-copy" data-i18n="lockedCopy">Get lifetime access to unlock the creator's posts and media.</p>
+            <a class="purchase-button dialog-cta" href="https://pay.hotmart.com/B104491931F?off=eyqtme27&amp;bid=1794524989375" data-i18n="dialogCta">
+              GET LIFETIME ACCESS
+            </a>
+          </dialog>
+        </div>
+
+        <aside class="right-column">
+          <section class="subscription-card desktop-subscription" aria-label="Assinatura">
+            <div class="section-label" data-i18n="subscription">SUBSCRIPTION</div>
+            <p class="offer-title" data-i18n="offerTitle">Limited offer - 75% off for 30 days!</p>
+            <div class="promo-message">
+              <span class="promo-sparkle" aria-hidden="true">✦</span>
+              <p><strong>FLASH SALE</strong> - Massive discount, get it before it's gone! First 100 subs only! 💗</p>
+            </div>
+            <a class="purchase-button" href="https://pay.hotmart.com/Y103757032E?off=m7iugbdj&amp;bid=1795821424740">
+              <span data-i18n="subscribe">SUBSCRIBE</span>
+              <strong data-i18n="monthlyPrice">$20.00 for 30 days</strong>
+            </a>
+            <p class="normal-price" data-i18n="normalPrice">Regular price $41.99 /month</p>
+            <div class="bundle-heading">
+              <span data-i18n="bundles">SUBSCRIPTION BUNDLES</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 12 5-5 5 5"></path></svg>
+            </div>
+            <a class="purchase-button bundle-button" href="https://pay.hotmart.com/W107535836D?off=cn70f63k&amp;bid=1794524996005">
+              <span data-i18n="twelveMonths">12 MONTHS</span>
+              <strong>$75.00 total</strong>
+            </a>
+          </section>
+          <nav class="footer-links" aria-label="Links de rodapé">
+            <a href="#privacy">Privacy</a><span>·</span>
+            <a href="#cookies">Cookie Notice</a><span>·</span>
+            <a href="#terms">Terms of Service</a>
+          </nav>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>
