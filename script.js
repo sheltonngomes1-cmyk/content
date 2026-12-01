@@ -388,7 +388,7 @@ function setPresence(isOnline, isLive) {
 }
 
 async function refreshPresence() {
-  setPresence(false, false);
+  setPresence(true, false);
   if (!presenceEndpoint || window.location.protocol === "file:") return;
 
   try {
