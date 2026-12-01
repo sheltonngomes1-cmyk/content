@@ -41,7 +41,7 @@
 
     <main class="site-shell" id="profile" hidden>
       <header class="site-toolbar">
-        <img class="profile-logo" src="assets/koraflash-logo.jpeg" alt="KORA Flash 18+">
+        <span class="toolbar-label" data-i18n="profileLabel">OnlyFans</span>
         <label class="language-control" for="profile-language">
           <span class="visually-hidden">Language</span>
           <select id="profile-language" aria-label="Language">
@@ -171,16 +171,16 @@
 
           <section class="posts-section" aria-label="Profile content">
             <div class="post-tabs" role="tablist" aria-label="Conteúdo do perfil">
-              <button class="post-tab is-active" id="posts-tab" type="button" role="tab" aria-controls="posts-panel" aria-selected="true" data-i18n="postsTab">POSTS</button>
-              <button class="post-tab" id="media-tab" type="button" role="tab" aria-controls="media-panel" aria-selected="false" data-i18n="mediaTab">MEDIA</button>
+              <button class="post-tab is-active" id="media-tab" type="button" role="tab" aria-controls="media-panel" aria-selected="true" data-i18n="mediaTab">MEDIA</button>
+              <button class="post-tab" id="posts-tab" type="button" role="tab" aria-controls="posts-panel" aria-selected="false" data-i18n="postsTab">POSTS</button>
             </div>
-            <div class="tab-panel" id="posts-panel" role="tabpanel" aria-labelledby="posts-tab">
-              <p class="preview-count" id="posts-count">Showing 5 of 139 posts</p>
-              <div class="preview-grid" id="posts-grid" aria-label="Post previews"></div>
-            </div>
-            <div class="tab-panel" id="media-panel" role="tabpanel" aria-labelledby="media-tab" hidden>
+            <div class="tab-panel" id="media-panel" role="tabpanel" aria-labelledby="media-tab">
               <p class="preview-count" id="media-count">Showing 4 of 321 media items</p>
               <div class="preview-grid media-grid" id="media-grid" aria-label="Media previews"></div>
+            </div>
+            <div class="tab-panel" id="posts-panel" role="tabpanel" aria-labelledby="posts-tab" hidden>
+              <p class="preview-count" id="posts-count">Showing 5 of 139 posts</p>
+              <div class="preview-grid" id="posts-grid" aria-label="Post previews"></div>
             </div>
             <div class="lifetime-cta">
               <div class="lifetime-lock" data-lock-icon aria-hidden="true"></div>

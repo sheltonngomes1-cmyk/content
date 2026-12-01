@@ -201,14 +201,6 @@ button:focus-visible {
   letter-spacing: 0.8px;
 }
 
-.profile-logo {
-  display: block;
-  width: 170px;
-  height: 38px;
-  object-fit: contain;
-  object-position: left center;
-}
-
 .page-grid {
   display: grid;
   grid-template-columns: minmax(0, 700px) minmax(270px, 320px);
